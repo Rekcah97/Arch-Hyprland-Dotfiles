@@ -1,6 +1,6 @@
 [window]
 decorations = "None"
-opacity = 0.9
+opacity = 0.5
 
 [font]
 normal = {family = "JetBrainsMono Nerd Font", style = "Regular"}
@@ -9,11 +9,20 @@ italic = {family = "JetBrainsMono Nerd Font", style = "Italic"}
 size = 11
 
 [window.padding]
-x = 10
-y = 10
+x = 20
+y = 20
 
-[keyboard]
-bindings = [
-    { key = "Insert", mods = "Shift", action = "Paste" },
-    { key = "Insert", mods = "Control", action = "Copy" }
-]
+[[keyboard.bindings]]
+key = "C"
+mods = "Super"
+action = "Copy"
+
+[[keyboard.bindings]]
+key = "V"
+mods = "Super"
+action = "Paste"
+
+[[keyboard.bindings]]
+key = "Return"
+mods = "Shift"
+chars = "\u001B\r"

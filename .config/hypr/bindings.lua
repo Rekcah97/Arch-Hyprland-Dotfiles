@@ -13,9 +13,10 @@ hl.bind(mainMod .. " + RETURN", hl.dsp.exec_cmd(terminal))
 hl.bind(mainMod .. " + W", hl.dsp.window.close())
 hl.bind(mainMod .. " + E", hl.dsp.exec_cmd(fileManager))
 hl.bind(mainMod .. " + SHIFT + B", hl.dsp.exec_cmd(browser))
-hl.bind(mainMod .. " + TAB", hl.dsp.exec_cmd("rofi -show window"))
+-- hl.bind(mainMod .. " + TAB", hl.dsp.exec_cmd("rofi -show window"))
 hl.bind(mainMod .. " + SPACE", hl.dsp.exec_cmd(menu))
-hl.bind(mainMod .. " + SHIFT + P", hl.dsp.exec_cmd("flameshot gui --delay 500"))
+hl.bind(mainMod .. " + P", hl.dsp.exec_cmd("omasnap"),
+  { description = "Open Screenshot tool" })
 
 -- Universal copy/paste/cut (commented out)
 -- hl.bind(mainMod .. " + C", hl.dsp.exec_cmd("xclip -selection clipboard"))
@@ -30,7 +31,7 @@ hl.bind(mainMod .. " + D", hl.dsp.exec_cmd("~/.local/share/arch/bin/brave-webapp
 
 -- Lockscreen & window management
 hl.bind(mainMod .. " + L", hl.dsp.exec_cmd("loginctl lock-session"))
-hl.bind(mainMod .. " + P", hl.dsp.window.pseudo())
+-- hl.bind(mainMod .. " + P", hl.dsp.window.pseudo())
 hl.bind(mainMod .. " + F", hl.dsp.window.fullscreen({ mode = 0 }))
 hl.bind(mainMod .. " + SHIFT + SPACE", hl.dsp.exec_cmd("/home/rekcah/.local/share/arch/bin/toggle-waybar.sh"))
 
