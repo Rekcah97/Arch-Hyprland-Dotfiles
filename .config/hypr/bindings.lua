@@ -33,7 +33,7 @@ hl.bind(mainMod .. " + D", hl.dsp.exec_cmd("~/.local/share/arch/bin/brave-webapp
 hl.bind(mainMod .. " + L", hl.dsp.exec_cmd("loginctl lock-session"))
 -- hl.bind(mainMod .. " + P", hl.dsp.window.pseudo())
 hl.bind(mainMod .. " + F", hl.dsp.window.fullscreen({ mode = 0 }))
-hl.bind(mainMod .. " + SHIFT + SPACE", hl.dsp.exec_cmd("/home/rekcah/.local/share/arch/bin/toggle-waybar.sh"))
+hl.bind(mainMod .. " + SHIFT + SPACE", hl.dsp.exec_cmd("$HOME/.local/share/arch/bin/toggle-waybar.sh"))
 
 -- Move focus with mainMod + arrow keys
 hl.bind(mainMod .. " + left",  hl.dsp.focus({ direction = "left" }))
@@ -84,10 +84,10 @@ hl.bind("XF86AudioMute", hl.dsp.exec_cmd("swayosd-client --output-volume mute-to
 hl.bind("XF86AudioMicMute", hl.dsp.exec_cmd("swayosd-client --input-volume mute-toggle"))
 hl.bind("XF86MonBrightnessUp", hl.dsp.exec_cmd("swayosd-client --brightness raise"))
 hl.bind("XF86MonBrightnessDown", hl.dsp.exec_cmd("swayosd-client --brightness lower"))
-hl.bind("XF86RFKill", hl.dsp.exec_cmd("/home/rekcah/.local/share/arch/bin/airplane.sh"))
+hl.bind("XF86RFKill", hl.dsp.exec_cmd("$HOME/.local/share/arch/bin/airplane.sh"))
 
 -- Requires playerctl
-hl.bind("XF86AudioPrev", hl.dsp.exec_cmd("/home/rekcah/.local/share/arch/bin/media.sh previous"))
-hl.bind("XF86AudioPlay", hl.dsp.exec_cmd("/home/rekcah/.local/share/arch/bin/media.sh play-pause"))
-hl.bind("XF86AudioPause", hl.dsp.exec_cmd("/home/rekcah/.local/share/arch/bin/media.sh play-pause"))
-hl.bind("XF86AudioNext", hl.dsp.exec_cmd("/home/rekcah/.local/share/arch/bin/media.sh next"))
+hl.bind("XF86AudioPrev", hl.dsp.exec_cmd("$HOME/.local/share/arch/bin/media.sh previous"))
+hl.bind("XF86AudioPlay", hl.dsp.exec_cmd("$HOME/.local/share/arch/bin/media.sh play-pause"))
+hl.bind("XF86AudioPause", hl.dsp.exec_cmd("$HOME/.local/share/arch/bin/media.sh play-pause"))
+hl.bind("XF86AudioNext", hl.dsp.exec_cmd("$HOME/.local/share/arch/bin/media.sh next"))

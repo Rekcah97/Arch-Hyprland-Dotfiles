@@ -64,7 +64,7 @@
     "interval": 2,
     "format": " CPU {usage}%",
     "tooltip": true,
-    "on-click": "/home/rekcah/.local/share/arch/bin/tmog",
+    "on-click": "$HOME/.local/share/arch/bin/tmog",
   },
   "memory": {
     "interval": 2,
@@ -128,13 +128,13 @@
     },
   },
   "custom/cpu-governor": {
-    "exec": "/home/rekcah/.local/share/arch/bin/cpu-governor-status.sh",
+    "exec": "$HOME/.local/share/arch/bin/cpu-governor-status.sh",
     "return-type": "json",
     "interval": 5,
     "tooltip": true,
     "format": "{}",
-    "on-click": "/home/rekcah/.local/share/arch/bin/cycle-governor.sh",
-    "on-click-right": "/home/rekcah/.local/share/arch/bin/cycle-governor.sh reverse",
+    "on-click": "$HOME/.local/share/arch/bin/cycle-governor.sh",
+    "on-click-right": "$HOME/.local/share/arch/bin/cycle-governor.sh reverse",
     "signal": 1,
   },
   "tray": {
